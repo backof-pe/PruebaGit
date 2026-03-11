@@ -1,2 +1,1 @@
-Hola Mundo, Hola Mundo
-Hola Mundo 
+Hola esto es un ejemplo de comparación de archivos.
