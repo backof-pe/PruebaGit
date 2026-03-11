@@ -1,1 +1,2 @@
 Hola Esto es ejmplo de comparación de archivos del archivo 01
+Nuevo archivo actualizado
